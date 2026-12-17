@@ -33,6 +33,7 @@ footer-dark: false
 
 ### 翻译&校对
 
+{% include portrait.html lookup="迷之xxx" style="small" %}
 {% include portrait.html lookup="dd" style="small" %}
 {% include portrait.html lookup="骨气犬" style="small" %}
 {% include portrait.html lookup="如月咏星" style="small" %}
